@@ -1,0 +1,11 @@
+{
+ "at": "2027-01-02T19:30:12+08:00",
+ "at_utc": "2027-01-02T11:30:12Z",
+ "server": true,
+ "overall": "bad",
+ "problems": [
+  "content-desk: late"
+ ],
+ "uptime_h": 55.3,
+ "disk_free_gb": 100.6
+}
